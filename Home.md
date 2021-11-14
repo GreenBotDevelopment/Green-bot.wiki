@@ -4,4 +4,4 @@ Welcome to the Green-bot wiki!
 
 - [Installing the bot](https://github.com/GreenBotDeveloppement/Green-bot/wiki/1.-Installing-the-bot)
 
-- [NodeJs version](https://github.com/GreenBotDeveloppement/Green-bot/wiki/1.-Installing-the-bot)
+- [NodeJs version](https://github.com/GreenBotDeveloppement/Green-bot/wiki/NodeJs-Version)
